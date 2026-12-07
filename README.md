@@ -1,9 +1,9 @@
 # Breast Cell Expression Explorer
 
 A Shiny app to explore gene expression across cell types using three single-cell data sets from:
-*  Reed et al. 2024 (healthy breast), 
-*  Yan et al. 2026 (triple-negative breast cancer),
-*  Chen et al. 2026 (breast cancer by clinical subgroup, integrated).
+*  [Reed et al. 2024](https://doi.org/10.1038/s41588-024-01688-9) (healthy breast), 
+*  [Yan et al. 2026](https://doi.org/10.1038/s41586-026-10469-9) (triple-negative breast cancer),
+*  [Chen et al. 2026](https://doi.org/10.1093/nargab/lqaf217) (breast cancer by clinical subgroup, integrated).
 
 
 ## Availability
