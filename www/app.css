@@ -1,0 +1,31 @@
+/* option titles in the sidebar ("Dataset", "Genes", ...) and above the plot */
+.sidebar .control-label, .plot-options .control-label { font-weight: 700; }
+
+/* the plot options sit in one row; drop the bottom margin Shiny adds to each input */
+.plot-options .form-group, .plot-options .shiny-input-container { margin-bottom: 0; }
+.plot-options .form-check { margin-bottom: 0; }
+.plot-options .control-label { display: block; margin-bottom: 0.25rem; }
+
+/* the gradient strip under the color palette choice, sitting right below the dropdown */
+.palette-swatch { height: 10px; border-radius: 3px; margin-top: -0.6rem; border: 1px solid rgba(0, 0, 0, 0.12); }
+
+/* the bar behind the app title: deep forest green */
+.navbar-static-top { background-color: #1b4332 !important; }
+
+/* the citation line under the app title */
+.app-subtitle { font-size: 0.85rem; font-weight: 400; opacity: 0.85; }
+.app-subtitle a { color: inherit; text-decoration: underline; }
+
+/* the "What the plot shows" card opens on a click; the header says so */
+.plot-help > summary { cursor: pointer; align-items: center; }
+.plot-help > summary::before { content: "\25B8"; margin-right: 0.5rem; }
+.plot-help[open] > summary::before { content: "\25BE"; }
+.plot-help > summary::after { content: "click to expand"; margin-left: 0.75rem; font-size: 0.85rem; text-decoration: underline; opacity: 0.7; }
+.plot-help[open] > summary::after { content: "click to collapse"; }
+.plot-help > summary:hover { background-color: rgba(0, 0, 0, 0.07); }
+.plot-help:not([open]) > summary { border-bottom: 0; }
+
+/* a plot is shown at its own fixed size; when it is larger than the box, both directions
+   scroll instead of the plot being squeezed */
+.plot-scroll { overflow: auto; max-height: 80vh; }
+.plot-scroll .shiny-plot-output img { max-width: none; }

@@ -1,0 +1,25 @@
+compartment	compartment_name	cell_type	cell_type_name	cell_type_code
+Epithelial	Epithelial	basal-myoepithelial cell of mammary gland	Basal-myoepithelial cell	BMYO
+Epithelial	Epithelial	luminal adaptive secretory precursor cell of mammary gland	Luminal adaptive secretory precursor cell	LASP
+Epithelial	Epithelial	luminal hormone-sensing cell of mammary gland	Luminal hormone-sensing cell	LHS
+Immune	Immune	"naive thymus-derived CD4-positive, alpha-beta T cell"	Naive thymus-derived CD4+ alpha-beta T cell	CD4 T Naive
+Immune	Immune	CD4-positive helper T cell	CD4+ helper T cell	CD4 T H
+Immune	Immune	"CD8-positive, alpha-beta memory T cell"	CD8+ alpha-beta memory T cell	CD8 T Mem
+Immune	Immune	"effector memory CD8-positive, alpha-beta T cell"	Effector memory CD8+ alpha-beta T cell	CD8 T EM
+Immune	Immune	Tc1 cell	Tc1 cell	Tc1
+Immune	Immune	mature NK T cell	Mature NK T cell	NK Mat
+Immune	Immune	natural killer cell	Natural killer cell	NK
+Immune	Immune	naive B cell	Naive B cell	B Naive
+Immune	Immune	unswitched memory B cell	Unswitched memory B cell	B USM
+Immune	Immune	class switched memory B cell	Class switched memory B cell	B CSM
+Immune	Immune	plasma cell	Plasma cell	Plasma
+Immune	Immune	innate lymphoid cell	Innate lymphoid cell	ILC
+Immune	Immune	dendritic cell	Dendritic cell	DC
+Immune	Immune	macrophage	Macrophage	Mac
+Stromal	Stromal	capillary endothelial cell	Capillary endothelial cell	Endo-cap
+Stromal	Stromal	endothelial cell of artery	Endothelial cell of artery	Endo-art
+Stromal	Stromal	endothelial cell of lymphatic vessel	Endothelial cell of lymphatic vessel	Endo-lymph
+Stromal	Stromal	endothelial tip cell	Endothelial tip cell	Endo-tip
+Stromal	Stromal	vein endothelial cell	Venous endothelial cell	Endo-ven
+Stromal	Stromal	fibroblast of mammary gland	Fibroblast of mammary gland	Fb
+Stromal	Stromal	perivascular cell	Perivascular cell	Pv

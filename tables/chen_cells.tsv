@@ -1,0 +1,46 @@
+compartment	compartment_name	cell_type	cell_type_name	cell_type_code	cell_state	cell_state_name	cell_state_code
+Epithelial	Epithelial	Epithelial	Epithelial	Epithelial	Epithelial	Epithelial	Epithelial
+Immune	Immune	T cell	T cell	T	CD4_Naive	Naive CD4 T cell	CD4 T Naive
+Immune	Immune	T cell	T cell	T	CD4_Tem	Effector memory CD4 T cell	CD4 T EM
+Immune	Immune	T cell	T cell	T	CD4_Tfh	Follicular helper CD4 T cell	CD4 T FH
+Immune	Immune	T cell	T cell	T	CD4_Th	CD4 T helper	CD4 T H
+Immune	Immune	T cell	T cell	T	CD4_Treg	Regulatory CD4 T cell	CD4 T REG
+Immune	Immune	T cell	T cell	T	CD8_Tem	Effector memory CD8 T cell	CD8 T EM
+Immune	Immune	T cell	T cell	T	CD8_Tex	Exhausted CD8 T cell	CD8 T EXH
+Immune	Immune	T cell	T cell	T	CD8_Isg	Interferon-stimulated CD8 T cell	CD8 Isg
+Immune	Immune	T cell	T cell	T	T_Prolif.	Proliferative T cell	T prolif
+Immune	Immune	NK cell	NK cell	NK	NK	Natural killer cell	NK
+Immune	Immune	NK cell	NK cell	NK	NK_Cyto.	Cytotoxic NK cell	NK cyto
+Immune	Immune	NK cell	NK cell	NK	NK_rNK	Reprogrammed NK cell	rNK
+Immune	Immune	B cell	B cell	B	B_Naive	Naive B cell	B Naive
+Immune	Immune	B cell	B cell	B	B_Cell	General B cell	B Gen
+Immune	Immune	B cell	B cell	B	B_ACB	Activated B cell	B ACB
+Immune	Immune	B cell	B cell	B	B_GCB	Germinal center B cell	B GC
+Immune	Immune	B cell	B cell	B	B_IFIT	Interferon-induced B cell	B IFIT
+Immune	Immune	B cell	B cell	B	Plasma_IgG	Plasma cell expressing IgG	Plasma-IgG
+Immune	Immune	Myeloid	Myeloid	Myel	Mac/Mono	Macrophage/monocyte	Mac/Mono
+Immune	Immune	Myeloid	Myeloid	Myel	Mac_Anti.	Antigen-presenting macrophage	Mac-anti
+Immune	Immune	Myeloid	Myeloid	Myel	Mac_ES	Early-stage macrophage	Mac-ES
+Immune	Immune	Myeloid	Myeloid	Myel	Mac_IFN	Interferon-responsive macrophage	Mac-IFN
+Immune	Immune	Myeloid	Myeloid	Myel	Mac_LA	Lipid-associated macrophage	Mac-LA
+Immune	Immune	Myeloid	Myeloid	Myel	Mac_RTM_IFN	Tissue-resident macrophage IFN	Mac-RTM-IFN
+Immune	Immune	Myeloid	Myeloid	Myel	Mac_RTM_LA	Tissue-resident macrophage LA	Mac-RTM-LA
+Immune	Immune	Myeloid	Myeloid	Myel	Mac_RTM_MT	Tissue-resident macrophage MT	Mac-RTM-MT
+Immune	Immune	Myeloid	Myeloid	Myel	cDC1	Conventional dendritic cell type 1	cDC1
+Immune	Immune	Myeloid	Myeloid	Myel	cDC2	Conventional dendritic cell type 2	cDC2
+Immune	Immune	Myeloid	Myeloid	Myel	mDC	Mature dendritic cell	mDC
+Immune	Immune	Myeloid	Myeloid	Myel	pDC	Plasmacytoid dendritic cell	pDC
+Immune	Immune	Myeloid	Myeloid	Myel	Mast	Mast cell	Mast
+Stromal	Stromal	Fibroblast	Fibroblast	Fb	CAFs (CA12+)	CA12+ Cancer-associated fibroblast	CA12+ CAF
+Stromal	Stromal	Fibroblast	Fibroblast	Fb	CAFs (COL11A1+)	COL11A1+ Cancer-associated fibroblast	COL11A1+ CAF
+Stromal	Stromal	Fibroblast	Fibroblast	Fb	CAFs (DPT+)	DPT+ Cancer-associated fibroblast	DPT+ CAF
+Stromal	Stromal	Fibroblast	Fibroblast	Fb	CAFs (LAMP5)	LAMP5 Cancer-associated fibroblast	LAMP5 CAF
+Stromal	Stromal	Fibroblast	Fibroblast	Fb	CAFs (PI16+)	PI16+ Cancer-associated fibroblast	PI16+ CAF
+Stromal	Stromal	Fibroblast	Fibroblast	Fb	Myofibroblast	Myofibroblast	Myofb
+Stromal	Stromal	Perivascular	Perivascular	Pv	PCs (ECM)	Extracellular-matrix pericyte	Peri-ECM
+Stromal	Stromal	Perivascular	Perivascular	Pv	VSMC	Vascular smooth muscle cell	VSMC
+Stromal	Stromal	Endothelial	Endothelial	Endo	Endo Arter.	Arterial endothelial cell	Endo-art
+Stromal	Stromal	Endothelial	Endothelial	Endo	Endo Capil.	Capillary endothelial cell	Endo-cap
+Stromal	Stromal	Endothelial	Endothelial	Endo	Endo Imm.	Immature endothelial cell	Endo-imm
+Stromal	Stromal	Endothelial	Endothelial	Endo	Endo Lymph.	Lymphatic endothelial cell	Endo-lymph
+Stromal	Stromal	Endothelial	Endothelial	Endo	Endo Ven.	Venous endothelial cell	Endo-ven

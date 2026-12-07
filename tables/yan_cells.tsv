@@ -1,0 +1,61 @@
+compartment	compartment_name	cell_type	cell_type_name	cell_type_code	cell_state	cell_state_name	cell_state_code
+epithelial_tumor	Epithelial tumor	abnormal cell	Epithelial cancer cell	Epith	M01_G2.M	M01 G2/M cell cycle phase	M01 G2_M
+epithelial_tumor	Epithelial tumor	abnormal cell	Epithelial cancer cell	Epith	M04_Stress	M04 Stress response	M04 Stress
+epithelial_tumor	Epithelial tumor	abnormal cell	Epithelial cancer cell	Epith	M05_Interferon	M05 Interferon signaling	M05 Interferon
+epithelial_tumor	Epithelial tumor	abnormal cell	Epithelial cancer cell	Epith	M06_HLA	M06 Human leukocyte antigen	M06 HLA
+epithelial_tumor	Epithelial tumor	abnormal cell	Epithelial cancer cell	Epith	M07_S.G1	M07 S/G1 cell cycle phase	M07 S_G1
+epithelial_tumor	Epithelial tumor	abnormal cell	Epithelial cancer cell	Epith	M08_Hypoxia	M08 Hypoxia response	M08 Hypoxia
+epithelial_tumor	Epithelial tumor	abnormal cell	Epithelial cancer cell	Epith	M09_Basal	M09 Basal lineage	M09 Basal
+epithelial_tumor	Epithelial tumor	abnormal cell	Epithelial cancer cell	Epith	M10_EMT	M10 Epithelial-to-mesenchymal transition	M10 EMT
+epithelial_tumor	Epithelial tumor	abnormal cell	Epithelial cancer cell	Epith	M11_LumSec	M11 Luminal secretory lineage	M11 LumSec
+epithelial_tumor	Epithelial tumor	abnormal cell	Epithelial cancer cell	Epith	M12_Cholesterol	M12 Cholesterol synthesis	M12 Cholesterol
+epithelial_tumor	Epithelial tumor	abnormal cell	Epithelial cancer cell	Epith	M13_StressER	M13 Endoplasmic reticulum stress	M13 StressER
+immune	Immune	T cell	T/NK cell	T/NK	CD4-TCM	Central memory CD4 T cell	CD4 T CM
+immune	Immune	T cell	T/NK cell	T/NK	CD4-TFH	Follicular helper CD4 T cell	CD4 T FH
+immune	Immune	T cell	T/NK cell	T/NK	CD4-TIFN	Interferon-responsive CD4 T cell	CD4 T IFN
+immune	Immune	T cell	T/NK cell	T/NK	CD4-TN	Naive CD4 T cell	CD4 T Naive
+immune	Immune	T cell	T/NK cell	T/NK	CD4-TREG	Regulatory CD4 T cell	CD4 T REG
+immune	Immune	T cell	T/NK cell	T/NK	CD8-TEFF	Effector CD8 T cell	CD8 T EFF
+immune	Immune	T cell	T/NK cell	T/NK	CD8-TEM	Effector memory CD8 T cell	CD8 T EM
+immune	Immune	T cell	T/NK cell	T/NK	CD8-TEXH	Exhausted CD8 T cell	CD8 T EXH
+immune	Immune	T cell	T/NK cell	T/NK	CD8-TIFN	Interferon-responsive CD8 T cell	CD8 T IFN
+immune	Immune	T cell	T/NK cell	T/NK	CD8-TRM	Resident memory CD8 T cell	CD8 T RM
+immune	Immune	T cell	T/NK cell	T/NK	GD-T	Gamma-delta T cell	GD T
+immune	Immune	T cell	T/NK cell	T/NK	NK-CD16high	NK cell with high CD16 expression	NK CD16high
+immune	Immune	T cell	T/NK cell	T/NK	NK-CD16low	NK cell with low CD16 expression	NK CD16low
+immune	Immune	T cell	T/NK cell	T/NK	T-prolif	Proliferative T cell	T prolif
+immune	Immune	lymphocyte of B lineage	B cell	B	BIFN	Interferon-responsive B cell	B IFN
+immune	Immune	lymphocyte of B lineage	B cell	B	BMEM-switched	Class switched memory B cell	B MEM-switched
+immune	Immune	lymphocyte of B lineage	B cell	B	BN	Naive B cell	B Naive
+immune	Immune	lymphocyte of B lineage	B cell	B	GC-B	Germinal center B cell	GC B
+immune	Immune	lymphocyte of B lineage	B cell	B	plasma-IgA	Plasma cell expressing IgA	Plasma-IgA
+immune	Immune	lymphocyte of B lineage	B cell	B	plasma-IgG	Plasma cell expressing IgG	Plasma-IgG
+immune	Immune	myeloid leukocyte	Myeloid	Myel	cDC1	Conventional dendritic cell type 1	cDC1
+immune	Immune	myeloid leukocyte	Myeloid	Myel	cDC2	Conventional dendritic cell type 2	cDC2
+immune	Immune	myeloid leukocyte	Myeloid	Myel	mDC	Mature dendritic cell	mDC
+immune	Immune	myeloid leukocyte	Myeloid	Myel	mac-ECM	Extracellular matrix remodeling-related macrophage	Mac-ECM
+immune	Immune	myeloid leukocyte	Myeloid	Myel	mac-IFN	Interferon-responsive macrophage	Mac-IFN
+immune	Immune	myeloid leukocyte	Myeloid	Myel	mac-M1-CCL	Chemokine (CCL)-related macrophage	Mac-M1-CCL
+immune	Immune	myeloid leukocyte	Myeloid	Myel	mac-M2-CXCL	Chemokine (CXCL)-related macrophage	Mac-M2-CXCL
+immune	Immune	myeloid leukocyte	Myeloid	Myel	mac-angio	Angiogenesis-related macrophage	Mac-angio
+immune	Immune	myeloid leukocyte	Myeloid	Myel	mac-lip-C1Q	"Lipid-related macrophage, C1q complement+"	Mac-lip-C1Q
+immune	Immune	myeloid leukocyte	Myeloid	Myel	mac-lip-CD36	"Lipid-related macrophage, CD36+"	Mac-lip-CD36
+immune	Immune	myeloid leukocyte	Myeloid	Myel	mast	Mast cell	Mast
+immune	Immune	myeloid leukocyte	Myeloid	Myel	mono-class	Classical monocyte	Mono-class
+immune	Immune	myeloid leukocyte	Myeloid	Myel	mye-prolif	Proliferating myeloid cell	Mye-prolif
+immune	Immune	myeloid leukocyte	Myeloid	Myel	neutrophil	Neutrophil	Neutrophil
+immune	Immune	myeloid leukocyte	Myeloid	Myel	pDC	Plasmacytoid dendritic cell	pDC
+stroma	Stromal	endothelial cell	Endothelial	Endo	TEC	Tumor endothelial cell	TEC
+stroma	Stromal	endothelial cell	Endothelial	Endo	endo-arterial	Arterial endothelial cell	Endo-art
+stroma	Stromal	endothelial cell	Endothelial	Endo	endo-capillary	Capillary endothelial cell	Endo-cap
+stroma	Stromal	endothelial cell	Endothelial	Endo	endo-lymph	Lymphatic endothelial cell	Endo-lymph
+stroma	Stromal	endothelial cell	Endothelial	Endo	endo-prolif	Proliferative endothelial cell	Endo-prol
+stroma	Stromal	endothelial cell	Endothelial	Endo	endo-venous	Venous endothelial cell	Endo-ven
+stroma	Stromal	fibroblast	Fibroblast	Fb	CAFs	Cancer-associated fibroblast	CAF
+stroma	Stromal	fibroblast	Fibroblast	Fb	fibro-major	Major fibroblast subtype	Fibro-major
+stroma	Stromal	fibroblast	Fibroblast	Fb	fibro-matrix	Matrix fibroblast	Fibro-matrix
+stroma	Stromal	fibroblast	Fibroblast	Fb	fibro-prematrix	Pre-matrix fibroblast	Fibro-premat
+stroma	Stromal	perivascular cell	Perivascular	Pv	VSMC-contra	Contractile vascular smooth muscle cell	VSMC-contra
+stroma	Stromal	perivascular cell	Perivascular	Pv	VSMC-synth	Synthetic vascular smooth muscle cell	VSMC-synth
+stroma	Stromal	perivascular cell	Perivascular	Pv	peri-class	Classical pericyte	Peri-class
+stroma	Stromal	perivascular cell	Perivascular	Pv	peri-immune	Immune-signaling pericyte	Peri-immune
